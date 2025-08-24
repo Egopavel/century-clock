@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+  <!-- Базовые настройки документа -->
+  <meta charset="UTF-8"> <!-- Кодировка UTF-8 -->
+  <title>Часы на 100 лет вперёд</title> <!-- Заголовок страницы -->
+  <link rel="stylesheet" href="style.css"> <!-- Подключение стилей -->
+</head>
+<body>
+<!-- Основная структура часов -->
+<div class="clock" data-date="2025-04-55">
+  <!-- Контейнеры для каждого типа времени (годы, секунды и так далее) -->
+  <div>
+    <div data-clock="years" data-numbers="101" class="clock-face"></div> <!-- 100-летний круг -->
+  </div>
+  <div>
+    <div data-clock="seconds" data-numbers="60" class="clock-face"></div> <!-- Секунды -->
+  </div>
+  <div>
+    <div data-clock="minutes" data-numbers="60" class="clock-face"></div> <!-- Минуты -->
+  </div>
+  <div>
+    <div data-clock="hours" data-numbers="24" class="clock-face"></div> <!-- Часы -->
+  </div>
+  <div>
+    <div data-clock="days" data-numbers="31" class="clock-face"></div> <!-- Дни месяца -->
+  </div>
+  <div>
+    <div data-clock="months" data-numbers="12" class="clock-face"></div> <!-- Месяцы -->
+  </div>
+  <div>
+    <div data-clock="day-names" data-numbers="7" class="clock-face"></div> <!-- Дни недели -->
+  </div>
+  <!-- Кнопка выбора языка -->
+  <button type="button" id="current-lang" class="current-lang-display">en</button>
+</div>
+
+<!-- Диалоговое окно выбора языка -->
+<dialog id="language-dialog">
+  <!-- Кнопка закрытия диалога -->
+  <button type="button" id="btn-dialog-close" class="btn-dialog-close " autofocus>✕</button>
+  <!-- Контейнер для вариантов языков -->
+  <div id="language-options" class="language-options"></div>
+</dialog>
+
+<!-- Подключение основного скрипта -->
+<script src="script.js"></script>
+</body>
+</html>
